@@ -1,0 +1,36 @@
+{
+  "name": "wc2026-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "2026 북중미 월드컵 진출 확률 대시보드 (몬테카를로 + 경우의 수)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "fetch": "tsx scripts/fetch-results.ts",
+    "compute": "tsx scripts/compute.ts",
+    "bootstrap": "tsx scripts/bootstrap-fixtures.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.4",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.8",
+    "vitest": "^2.1.1"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "_comment": "2026 FIFA 월드컵 본선 48개국. group/pot/조편성은 2025-12-05 최종 추첨 확정값. rating은 2026-06 FIFA 랭킹 순서(아르헨티나>스페인>프랑스>잉글랜드>포르투갈>브라질, 멕시코14>미국17>캐나다30위)를 반영한 전력 추정치(시뮬레이션 입력값, engine/strength.ts에서 튜닝 가능). 실데이터 연동 시 fetch-results가 일정/스코어를 갱신한다.",
+  "teams": [
+    { "code": "MEX", "group": "A", "pot": 1, "nameKo": "멕시코", "nameEn": "Mexico", "flag": "🇲🇽", "rating": 1660, "host": true },
+    { "code": "RSA", "group": "A", "pot": 3, "nameKo": "남아공", "nameEn": "South Africa", "flag": "🇿🇦", "rating": 1450 },
+    { "code": "KOR", "group": "A", "pot": 2, "nameKo": "대한민국", "nameEn": "Korea Republic", "flag": "🇰🇷", "rating": 1585 },
+    { "code": "CZE", "group": "A", "pot": 4, "nameKo": "체코", "nameEn": "Czechia", "flag": "🇨🇿", "rating": 1490 },
+
+    { "code": "CAN", "group": "B", "pot": 1, "nameKo": "캐나다", "nameEn": "Canada", "flag": "🇨🇦", "rating": 1560, "host": true },
+    { "code": "BIH", "group": "B", "pot": 4, "nameKo": "보스니아", "nameEn": "Bosnia and Herzegovina", "flag": "🇧🇦", "rating": 1470 },
+    { "code": "QAT", "group": "B", "pot": 3, "nameKo": "카타르", "nameEn": "Qatar", "flag": "🇶🇦", "rating": 1450 },
+    { "code": "SUI", "group": "B", "pot": 2, "nameKo": "스위스", "nameEn": "Switzerland", "flag": "🇨🇭", "rating": 1650 },
+
+    { "code": "BRA", "group": "C", "pot": 1, "nameKo": "브라질", "nameEn": "Brazil", "flag": "🇧🇷", "rating": 1760 },
+    { "code": "MAR", "group": "C", "pot": 2, "nameKo": "모로코", "nameEn": "Morocco", "flag": "🇲🇦", "rating": 1710 },
+    { "code": "HAI", "group": "C", "pot": 4, "nameKo": "아이티", "nameEn": "Haiti", "flag": "🇭🇹", "rating": 1320 },
+    { "code": "SCO", "group": "C", "pot": 3, "nameKo": "스코틀랜드", "nameEn": "Scotland", "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿", "rating": 1500 },
+
+    { "code": "USA", "group": "D", "pot": 1, "nameKo": "미국", "nameEn": "United States", "flag": "🇺🇸", "rating": 1650, "host": true },
+    { "code": "PAR", "group": "D", "pot": 3, "nameKo": "파라과이", "nameEn": "Paraguay", "flag": "🇵🇾", "rating": 1480 },
+    { "code": "AUS", "group": "D", "pot": 2, "nameKo": "호주", "nameEn": "Australia", "flag": "🇦🇺", "rating": 1500 },
+    { "code": "TUR", "group": "D", "pot": 4, "nameKo": "튀르키예", "nameEn": "Türkiye", "flag": "🇹🇷", "rating": 1560 },
+
+    { "code": "GER", "group": "E", "pot": 1, "nameKo": "독일", "nameEn": "Germany", "flag": "🇩🇪", "rating": 1720 },
+    { "code": "CUW", "group": "E", "pot": 4, "nameKo": "쿠라소", "nameEn": "Curaçao", "flag": "🇨🇼", "rating": 1300 },
+    { "code": "CIV", "group": "E", "pot": 3, "nameKo": "코트디부아르", "nameEn": "Côte d'Ivoire", "flag": "🇨🇮", "rating": 1500 },
+    { "code": "ECU", "group": "E", "pot": 2, "nameKo": "에콰도르", "nameEn": "Ecuador", "flag": "🇪🇨", "rating": 1570 },
+
+    { "code": "NED", "group": "F", "pot": 1, "nameKo": "네덜란드", "nameEn": "Netherlands", "flag": "🇳🇱", "rating": 1752 },
+    { "code": "JPN", "group": "F", "pot": 2, "nameKo": "일본", "nameEn": "Japan", "flag": "🇯🇵", "rating": 1640 },
+    { "code": "SWE", "group": "F", "pot": 4, "nameKo": "스웨덴", "nameEn": "Sweden", "flag": "🇸🇪", "rating": 1530 },
+    { "code": "TUN", "group": "F", "pot": 3, "nameKo": "튀니지", "nameEn": "Tunisia", "flag": "🇹🇳", "rating": 1490 },
+
+    { "code": "BEL", "group": "G", "pot": 1, "nameKo": "벨기에", "nameEn": "Belgium", "flag": "🇧🇪", "rating": 1740 },
+    { "code": "EGY", "group": "G", "pot": 3, "nameKo": "이집트", "nameEn": "Egypt", "flag": "🇪🇬", "rating": 1520 },
+    { "code": "IRN", "group": "G", "pot": 2, "nameKo": "이란", "nameEn": "IR Iran", "flag": "🇮🇷", "rating": 1560 },
+    { "code": "NZL", "group": "G", "pot": 4, "nameKo": "뉴질랜드", "nameEn": "New Zealand", "flag": "🇳🇿", "rating": 1340 },
+
+    { "code": "ESP", "group": "H", "pot": 1, "nameKo": "스페인", "nameEn": "Spain", "flag": "🇪🇸", "rating": 1875 },
+    { "code": "CPV", "group": "H", "pot": 4, "nameKo": "카보베르데", "nameEn": "Cabo Verde", "flag": "🇨🇻", "rating": 1380 },
+    { "code": "KSA", "group": "H", "pot": 3, "nameKo": "사우디아라비아", "nameEn": "Saudi Arabia", "flag": "🇸🇦", "rating": 1430 },
+    { "code": "URU", "group": "H", "pot": 2, "nameKo": "우루과이", "nameEn": "Uruguay", "flag": "🇺🇾", "rating": 1680 },
+
+    { "code": "FRA", "group": "I", "pot": 1, "nameKo": "프랑스", "nameEn": "France", "flag": "🇫🇷", "rating": 1865 },
+    { "code": "SEN", "group": "I", "pot": 2, "nameKo": "세네갈", "nameEn": "Senegal", "flag": "🇸🇳", "rating": 1630 },
+    { "code": "IRQ", "group": "I", "pot": 4, "nameKo": "이라크", "nameEn": "Iraq", "flag": "🇮🇶", "rating": 1410 },
+    { "code": "NOR", "group": "I", "pot": 3, "nameKo": "노르웨이", "nameEn": "Norway", "flag": "🇳🇴", "rating": 1640 },
+
+    { "code": "ARG", "group": "J", "pot": 1, "nameKo": "아르헨티나", "nameEn": "Argentina", "flag": "🇦🇷", "rating": 1886 },
+    { "code": "ALG", "group": "J", "pot": 3, "nameKo": "알제리", "nameEn": "Algeria", "flag": "🇩🇿", "rating": 1500 },
+    { "code": "AUT", "group": "J", "pot": 2, "nameKo": "오스트리아", "nameEn": "Austria", "flag": "🇦🇹", "rating": 1600 },
+    { "code": "JOR", "group": "J", "pot": 4, "nameKo": "요르단", "nameEn": "Jordan", "flag": "🇯🇴", "rating": 1400 },
+
+    { "code": "POR", "group": "K", "pot": 1, "nameKo": "포르투갈", "nameEn": "Portugal", "flag": "🇵🇹", "rating": 1780 },
+    { "code": "COD", "group": "K", "pot": 4, "nameKo": "콩고민주공화국", "nameEn": "DR Congo", "flag": "🇨🇩", "rating": 1480 },
+    { "code": "UZB", "group": "K", "pot": 3, "nameKo": "우즈베키스탄", "nameEn": "Uzbekistan", "flag": "🇺🇿", "rating": 1440 },
+    { "code": "COL", "group": "K", "pot": 2, "nameKo": "콜롬비아", "nameEn": "Colombia", "flag": "🇨🇴", "rating": 1690 },
+
+    { "code": "ENG", "group": "L", "pot": 1, "nameKo": "잉글랜드", "nameEn": "England", "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿", "rating": 1820 },
+    { "code": "CRO", "group": "L", "pot": 2, "nameKo": "크로아티아", "nameEn": "Croatia", "flag": "🇭🇷", "rating": 1700 },
+    { "code": "GHA", "group": "L", "pot": 4, "nameKo": "가나", "nameEn": "Ghana", "flag": "🇬🇭", "rating": 1460 },
+    { "code": "PAN", "group": "L", "pot": 3, "nameKo": "파나마", "nameEn": "Panama", "flag": "🇵🇦", "rating": 1440 }
+  ]
+}
